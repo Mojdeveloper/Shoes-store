@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <a href="index.html">
+                    <li>Home</li>
+                </a>
+                <a href="products.html">
+                    <li>Products</li>
+                </a>
+                <a href="#">
+                    <li>Blog</li>
+                </a>
+                <a href="#">
+                    <li>About Us</li>
+                </a>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="section-holder">
+            <h2 style="padding: 25px; text-align: center; font-size: 32px;">Basket <i class="fa fa-shopping-cart"></i>
+            </h2>
+            <table id="table-holder">
+                
+            </table>
+        </section>
+
+
+    </main>
+    <br>
+   <footer>
+        <img src="src/images/brine-logo.svg">
+        <img src="src/images/teamsports-logo.svg">
+        <img src="src/images/warror.svg">
+        <div id="footer-down">
+            <h3>Designed & Developed by <span class="yellow_color"> Mojtaba Sadeghi</span> </h3>
+        </div>
+    </footer>
+
+
+</body>
+<script src="utils/cookies.js"></script>
+<script src="DB/productDb.js"></script>
+<script src="DB/basketDb.js"></script>
+<script src="handlers/ProductHandlers.js"></script>
+<script src="models/product.js"></script>
+<script src="controllers/basketCtrl.js"></script>
+<script src="src/main.js"></script>
+
+</html>

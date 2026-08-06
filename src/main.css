@@ -1,0 +1,169 @@
+@font-face {
+    font-family: Ubuntu;
+    src: url("fonts/Ubuntu-Regular.ttf");
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Ubuntu;
+}
+
+header {
+    padding: 15px;
+
+}
+
+a {
+
+    text-decoration: none;
+    color: #111;
+
+}
+
+li {
+    text-align: center;
+    display: inline-block;
+    width: 80px;
+}
+
+ul {
+    list-style: none;
+
+}
+
+#section-items,
+#items {
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+
+}
+
+.item {
+    width: 30%;
+    margin: 0 auto;
+    display: inline-block;
+    margin: 15px;
+    transition: all 0.3s ease;
+
+
+
+}
+
+.item:hover {
+    scale: 1.1;
+    box-shadow: 1px 1px 5px 1px #f7f7f7;
+}
+
+.info-item {
+    text-align: left;
+    padding: 15px;
+    line-height: 30px;
+}
+
+.info-item h3 {
+    color: #333333;
+}
+
+.info-item h5 {
+    color: #808080;
+    font-weight: lighter;
+}
+
+.btn {
+    border: none;
+    padding: 25px;
+    background: #CF082C;
+    color: #fff;
+    border: 3px solid #CF082C;
+    transition: all 0.3s ease;
+    font-size: 16px;
+
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: #CF082C;
+}
+
+footer {
+    padding: 50px;
+    text-align: center;
+    margin-top: 60px;
+    background-color: #fafafa;
+    font-size: 14px;
+
+}
+
+footer img {
+    width: 120px;
+    height: 2rem;
+    margin-left: 15px;
+}
+
+#footer-down {
+    color: #33333383;
+    margin-top: 20px;
+}
+
+.yellow_color {
+    color: rgb(203, 182, 0);
+}
+
+#left-box {
+    width: 47%;
+    display: inline-block;
+    padding: 15px;
+}
+
+#right-box {
+    width: 47%;
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+    padding: 15px;
+}
+
+#right-box p {
+    text-align: justify;
+
+}
+
+#main-section {
+    width: 80%;
+    margin: 25px auto;
+}
+
+#section-holder {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#table-holder {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+#table-holder tr:nth-child(2n+1) {
+    background: #fafafa;
+}
+
+.btn-basket {
+    border: none;
+    background: none;
+    text-align: center;
+    width: 20px;
+    font-size: 21px;
+    border: 1px solid #ddd;
+    padding: 0;
+    margin: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-basket:hover {
+    background: #333;
+    color: #fff
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <a href="index.html">
+                    <li>Home</li>
+                </a>
+                <a href="products.html">
+                    <li>Products</li>
+                </a>
+                <a href="#">
+                    <li>Blog</li>
+                </a>
+                <a href="#">
+                    <li>About Us</li>
+                </a>
+                <a href="basket.html">
+                    <li style="float: right;"><i class="fa fa-shopping-cart"></i></li>
+                </a>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="main-section">
+            <div id="left-box">
+                <img id="product-image" src="src/images/shoes10.jpeg" width="100%">
+            </div>
+            <div id="right-box">
+                <h1 id="product-title" style="padding: 25px;">Fresh fowm X 860v1</h1>
+                <span id="product-price" style="font-size: 14px;">$205</span>
+                <br>
+                <br>
+                <span style="color: #808080; font-size: 13px;">Men's Running</span>
+                <br><br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda ipsum, iusto exercitationem ex,
+                    sint consequatur culpa in, distinctio explicabo odit debitis iure. Similique repellendus tempore
+                    possimus veniam, ad assumenda sed quae accusamus, quisquam voluptatum nihil magni, sapiente saepe
+                    suscipit voluptas non quibusdam minus id nemo iste sunt molestias facere dolores dicta! Hic quidem
+                    doloribus eum, accusantium architecto sint deserunt totam impedit voluptatum libero excepturi
+                    molestiae provident placeat necessitatibus numquam. Explicabo hic, quasi laborum ab quas, accusamus,
+                    praesentium iusto laudantium maxime facilis in? Sit aspernatur sunt non harum. Aut, quos quam.
+                    Voluptas, pariatur officiis animi dolorum dolor minus blanditiis quis, debitis eum natus ab
+                    perferendis quae alias nihil quia nisi adipisci cupiditate esse ipsam! Reiciendis praesentium
+                    molestiae doloribus quo natus libero consequuntur dolores, nesciunt aliquam, modi unde ducimus
+                    minima! Nam perspiciatis numquam voluptates, sapiente odit possimus, fuga rerum illo nesciunt
+                    laboriosam quod minima hic cum pariatur, non neque id explicabo consequatur?</p>
+                <br>
+                <br>
+
+                <input type="button" onclick="addToBasket()" class="btn" value="Add to Card">
+
+            </div>
+
+        </section>
+
+
+
+
+    </main>
+    <br>
+     <footer>
+        <img src="src/images/brine-logo.svg">
+        <img src="src/images/teamsports-logo.svg">
+        <img src="src/images/warror.svg">
+        <div id="footer-down">
+            <h3>Designed & Developed by <span class="yellow_color"> Mojtaba Sadeghi</span> </h3>
+        </div>
+    </footer>
+
+
+</body>
+<script src="utils/cookies.js"></script>
+<script src="DB/productDb.js"></script>
+<script src="DB/basketDb.js"></script>
+<script src="handlers/ProductHandlers.js"></script>
+<script src="models/product.js"></script>
+<script src="src/main.js"></script>
+<script src="controllers/productCtrl.js"></script>
+
+</html>
